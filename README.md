@@ -26,4 +26,4 @@ A point-of-sale system built for Kenyan cyber cafés, used every day at our own 
 
 ## Contact
 
-📧 phylassonet@gmail.com · 📞 0725 243 489
+📧 phylassoweb@gmail.com · 📞 0725 243 489
