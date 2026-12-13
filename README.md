@@ -2,7 +2,7 @@
 
 # Phylassonet Solutions
 
-**Cyber café, printing and online services — Githurai, Nairobi, Kenya**
+**Cyber café, printing and online services — Kahawa West, Nairobi, Kenya**
 
 *Quality, Unique, Swift*
 
