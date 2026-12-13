@@ -3,6 +3,7 @@
 # Phylassonet Solutions
 
 **Cyber café, printing and online services — Githurai, Nairobi, Kenya**
+
 *Quality, Unique, Swift*
 
 [![Website](https://img.shields.io/badge/Website-phylassonet--pos.pages.dev-0a7d3b?style=for-the-badge)](https://phylassonet-pos.pages.dev/)
@@ -22,6 +23,7 @@ A point-of-sale system built for Kenyan cyber cafés, used every day at our own 
 - **Daily, weekly, monthly and yearly** sales, profit and stock reports
 
 👉 **See the packages and buy online:** https://phylassonet-pos.pages.dev/
+
 📘 **Learn how it works:** https://phylassonet-pos.pages.dev/guide/
 
 ## Contact
