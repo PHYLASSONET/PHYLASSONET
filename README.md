@@ -8,6 +8,7 @@
 
 [![Website](https://img.shields.io/badge/Website-phylassonet--pos.pages.dev-0a7d3b?style=for-the-badge)](https://phylassonet-pos.pages.dev/)
 [![Study guide](https://img.shields.io/badge/Study%20guide-Read%20online-1565c0?style=for-the-badge)](https://phylassonet-pos.pages.dev/guide/)
+[![YouTube](https://img.shields.io/badge/YouTube-@phylassonetpos-c4302b?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@phylassonetpos)
 
 </div>
 
